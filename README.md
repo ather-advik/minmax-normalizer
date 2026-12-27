@@ -2,8 +2,6 @@
 
 Fit and apply per-feature min-max scaling with constant-column handling.
 
-Category: AI. 
-
 ## Run
 
 `python -m unittest discover -s tests -v`
