@@ -2,7 +2,7 @@
 
 Fit and apply per-feature min-max scaling with constant-column handling.
 
-Category: AI. Experimental educational software; AI assistance was used.
+Category: AI. 
 
 ## Run
 
